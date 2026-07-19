@@ -42,7 +42,7 @@ setInterval(nextSlide, 3000);
 updateCarousel();
 
 /*-------------RELOJ--------------*/
-const targetDate = new Date("2026-07-25T20:00:00"); // Cambiá esto a tu fecha objetivo
+const targetDate = new Date("2026-08-08T22:00:00"); // Cambiá esto a tu fecha objetivo
 
 function updateCountdown() {
     const now = new Date();
